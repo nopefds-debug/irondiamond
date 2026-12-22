@@ -1,0 +1,2 @@
+{ "required": true, "package": "dev.irondiamond.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["ClientMixin", "TooltipMixin"], "injectors": { "defaultRequire": 1 } }
